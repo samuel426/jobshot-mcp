@@ -58,6 +58,8 @@ Google 연결·전송 실패나 충돌이 나면 같은 공고를 로컬 웹 달
 
 ## 검증해야 할 설계 항목
 
+2026-11-29: PR #32의 기존 병합과 열린 PR 0개를 확인했다. 이슈 #33에서 [미리보기 릴리스 초안](releases/0.5-preview-draft.md)을 준비하고 사용자 휴대전화의 Vercel 예시 정상 보고를 기록했다. 로컬 달력 실기기·독립 Windows 첫 사용·릴리스 공개는 미완료다. [당일 기록](work-log/2026-11-29.md)을 따른다.
+
 2026-11-08 추가 결정: PR #30 병합 후 [이슈 #31](https://github.com/samuel426/jobshot-mcp/issues/31)에서 첫 미리보기의 Google 제공 방식을 로컬 기본·개인 OAuth 선택 연결로 확정했다. 공용 OAuth 앱 운영·공개 검증은 후속 범위로 옮기고 [개인 연결 안내](google-calendar.md)를 제공한다. 로컬 등록은 사용자 요청에 따르며 기존 Google 연결·전송 실패 대체 동작은 유지한다.
 
 2026-11-08: [이슈 #29](https://github.com/samuel426/jobshot-mcp/issues/29)에서 Windows 소스 설치형 미리보기의 [의존성 고지](third-party-notices.md)를 정리했다. 소스 설치 범위의 고지 작업은 완료했으며 바이너리 묶음은 이번 배포 대상이 아니다. Google 공개 방식·독립 사용자 설치·실기기·피드백·미리보기 릴리스는 #6에 남긴다. PR #26과 #28은 모두 병합됐으며 Vercel은 README의 화면 예시로 유지한다.
