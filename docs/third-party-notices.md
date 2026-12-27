@@ -74,6 +74,8 @@ MCP 문서나 코드를 복사해 재배포하는 경우 해당 부분의 실제
 
 ## 설치 환경 대조 기록
 
+2026-12-27에 semver 7.8.6과 개발 의존성 cross-spawn 7.1.2, parse5 8.1.1, entities 9.0.0의 설치 버전과 LICENSE를 다시 확인했다. 네 패키지 모두 [선언 목록](dependency-licenses.md)과 라이선스가 일치했다.
+
 Windows x64 개발 환경에서 잠금 파일상 런타임 항목 중 실제 설치된 11개를 확인했다. 모든 버전이 잠금 파일과 같았고 각각 고지 파일이 있었다. 이 수는 모든 OS의 설치 개수나 실제 실행 중 로드된 패키지 수를 뜻하지 않는다.
 
 | 설치 패키지 | 버전 | 패키지 안의 고지 파일 |
@@ -85,7 +87,7 @@ Windows x64 개발 환경에서 잠금 파일상 런타임 항목 중 실제 설
 | @modelcontextprotocol/core | 2.3.1 | LICENSE |
 | @modelcontextprotocol/server | 2.3.1 | LICENSE |
 | detect-libc | 2.1.2 | LICENSE |
-| semver | 7.8.5 | LICENSE |
+| semver | 7.8.6 | LICENSE |
 | sharp | 0.35.5 | LICENSE, README.md의 Licensing |
 | tslib | 2.8.1 | CopyrightNotice.txt, LICENSE.txt |
 | zod | 4.6.7 | LICENSE |
